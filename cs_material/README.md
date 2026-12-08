@@ -1,10 +1,36 @@
-# cs_material
+# חומרי לימוד במדעי המחשב
 
-Skeleton structure for self-made computer science teaching material (CS education generator project).
+אתר סטטי (HTML) עם משחקים, הדמיות ודפי תרגול לשיעורי מדעי המחשב. האתר מתפרסם דרך GitHub Pages.
 
-## Structure
-- `index.html` - main navigation page
-- `lessons/<name>/` - one folder per lesson (index.html, presentation.html, lesson-plan.html, practice.html, homework.html)
-- `games/<name>/` - interactive learning games
+## מבנה
 
-This is a blank skeleton, inspired by the folder layout used in similar static teaching-material sites, with original content to be filled in.
+```
+index.html              דף ראשי שמפנה לכל החומרים
+games/
+  loop-boom/index.html  בום של לולאה: ערכי המונה בלולאת for
+lessons/
+  for-step/             שיעור: קפיצות המונה בלולאת for
+    index.html          דף השיעור, עם קישורים לכל החומרים
+    presentation.html   מצגת לשיעור (אינטראקטיבית)
+    lesson-plan.html    מערך שיעור
+    lesson-plan.pdf     מערך שיעור להדפסה
+    roadmap.html        מפת דרכים למערך השיעור
+    practice.html       דף תרגול
+    homework.html       שיעורי בית
+.nojekyll               מבטל עיבוד Jekyll ב-GitHub Pages
+```
+
+## הוספת שיעור חדש
+
+1. יוצרים תיקייה `lessons/<שם>/` עם `index.html` שמרכז את כל הקישורים של השיעור.
+2. מוסיפים כרטיס בקטגוריה „שיעורים“ ב-`index.html` הראשי.
+
+## הוספת פריט חדש
+
+1. יוצרים תיקייה חדשה, למשל `games/<שם>/index.html` או `worksheets/<שם>/index.html`.
+2. מוסיפים קישור חזרה לדף הראשי: `<a href="../../index.html">`.
+3. מוסיפים כרטיס (`<a class="card">`) בקטגוריה המתאימה ב-`index.html`.
+
+## פרסום
+
+ב-GitHub: Settings → Pages → Source: Deploy from a branch → `main` / `(root)`.
